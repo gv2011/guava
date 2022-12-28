@@ -4,7 +4,7 @@
   <parent>
     <groupId>com.github.gv2011</groupId>
     <artifactId>parent-gv</artifactId>
-    <version>1.3</version>
+    <version>1.4-SNAPSHOT</version>
   </parent>
 
   <artifactId>guava-core</artifactId>
@@ -53,9 +53,5 @@
       <url>https://github.com/gv2011</url>
     </developer>
   </developers>
-
-  <properties>
-    <java.release>11</java.release>
-  </properties>
 
 </project>
